@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash($env:PYTHONIOENCODING='utf-8')",
+      "Bash(python:*)",
+      "Bash(powershell -Command:*)"
+    ]
+  }
+}
